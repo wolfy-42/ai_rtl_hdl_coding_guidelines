@@ -1,0 +1,5 @@
+# Local git identity (rules.md rule 1.9)
+git_identity.local.md
+
+# Operating system files
+.DS_Store
