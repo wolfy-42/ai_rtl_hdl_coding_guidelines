@@ -8,7 +8,7 @@ session.
 2026-12-29
 
 ## Branch
-Local git repository, no remote. Nothing has been pushed.
+`main`, pushed to the GitHub remote `origin` over SSH.
 
 ## Status
 - `recipe_ai_rtl_hdl_coding_guidelines.md`: 59 guidelines in nine sections.
